@@ -1,0 +1,63 @@
+{
+  "destination": {
+    "name": "Cape Coast",
+    "country": "Ghana",
+    "iso_country_code": "GH",
+    "currency_code": "GHS",
+    "best_time_to_visit": "November to March (dry season)",
+    "culture_summary": "Historic coastal city known for Fante hospitality, festivals, and heritage sites.",
+    "latitude": 5.1053,
+    "longitude": -1.2466,
+    "last_verified_date": "2026-12-25"
+  },
+  "attractions": [
+    {
+      "name": "Cape Coast Castle",
+      "category": "history",
+      "description": "UNESCO World Heritage coastal fortress and museum.",
+      "entry_fee_min": 0,
+      "entry_fee_max": 0,
+      "currency": "GHS",
+      "fee_is_verified": false,
+      "typical_dwell_minutes": 120,
+      "source_url": "https://whc.unesco.org/"
+    }
+  ],
+  "transport_options": [
+    {
+      "origin_area": "Accra",
+      "destination_area": "Cape Coast",
+      "mode": "intercity_bus",
+      "est_cost_min": 0,
+      "est_cost_max": 0,
+      "currency": "GHS",
+      "est_duration_minutes": 180,
+      "convenience_note": "Check STC or VIP stations for current schedules and fares.",
+      "is_estimated": true,
+      "last_verified_date": "2026-12-25"
+    }
+  ],
+  "travel_regulations": [
+    {
+      "passport_scope": "General",
+      "category": "etiquette",
+      "summary": "Brief one-line rule or expectation.",
+      "details": "Full explanation from an official source.",
+      "source_name": "Official Source Name",
+      "source_url": "https://example.gov",
+      "last_verified_date": "2026-12-25"
+    }
+  ],
+  "estimated_prices": [
+    {
+      "tier": "budget",
+      "category": "accommodation_per_night",
+      "min_price": 0,
+      "max_price": 0,
+      "currency": "GHS",
+      "is_estimated": true,
+      "source_note": "Replace with verified local range before seeding",
+      "last_verified_date": "2026-12-25"
+    }
+  ]
+}
